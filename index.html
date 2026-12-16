@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الصاصا كافيه — المنيو</title>
+<meta name="description" content="منيو الصاصا كافيه — قهوة وحلويات وعصائر. اختار طلبك وابعته على واتساب في ثواني.">
+<meta name="theme-color" content="#4A1E08">
+<meta property="og:title" content="الصاصا كافيه — المنيو">
+<meta property="og:description" content="منيو الصاصا كافيه — قهوة وحلويات وعصائر. اختار طلبك وابعته على واتساب في ثواني.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الصاصا كافيه">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-lead">
+      <a class="brand" href="#top">
+        <img class="brand-logo" id="brandLogo" alt="الصاصا كافيه" src="assets/logo.png">
+        <span class="brand-name" id="brandName">الصاصا كافيه</span>
+      </a>
+    </div>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="السلة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h2.2l2.3 12.2a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 2-1.6L21 7H5.3"/></svg>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-slide is-active" id="heroSlideA" src="assets/covers/cover-1.webp" alt="" decoding="async" fetchpriority="high">
+    <img class="hero-slide" id="heroSlideB" alt="" decoding="async">
+  </div>
+  <div class="hero-body">
+    <div class="hero-info">
+    <span class="hero-kicker" id="heroKicker">منيو إلكتروني · تانيس</span>
+    <h1 id="heroTitle">الصاصا كافيه</h1>
+    <p class="hero-tagline" id="heroTagline"></p>
+    <div class="hero-meta" id="heroMeta"></div>
+    <div class="hero-cta">
+      <button class="btn btn-primary" id="heroCta" type="button">
+        شوف المنيو واطلب
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+      </button>
+      <a class="btn btn-ghost" id="heroCall" href="#" hidden>اتصل بينا</a>
+    </div>
+    <div class="hero-install">
+      <button class="install-btn install-btn-hero" data-install-btn type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 8v6M9 11h6"/></svg>
+        أضف المنيو على شاشتك
+      </button>
+    </div>
+    </div>
+  </div>
+</section>
+
+<div class="sticky-nav">
+  <div class="catbar" id="catBar"></div>
+  <div class="searchrow">
+    <div class="searchbox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="دوّر على حاجة في المنيو…" autocomplete="off" aria-label="بحث في المنيو">
+    </div>
+  </div>
+</div>
+
+<main class="wrap" id="menuRoot">
+  <div class="grid" style="padding-top:22px">
+    <div class="skel" style="height:190px"></div><div class="skel" style="height:190px"></div>
+    <div class="skel" style="height:190px"></div><div class="skel" style="height:190px"></div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><img id="footLogo" src="assets/logo.png" alt=""><span id="footName">الصاصا كافيه</span></div>
+      <div class="foot-lines" id="footLines"></div>
+    </div>
+    <div class="foot-contact" id="footContact" hidden></div>
+    <div class="foot-install">
+      <button class="install-btn" data-install-btn type="button" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 8v6M9 11h6"/></svg>
+        أضف المنيو على شاشتك
+      </button>
+    </div>
+    <p class="foot-note">المنيو إلكتروني — الطلبات بتوصل على واتساب مباشرة.</p>
+  </div>
+</footer>
+
+<button class="cart-fab" id="cartFab" type="button">
+  <span class="fab-right"><span class="fab-count" id="fabCount">0</span> عرض السلة</span>
+  <span class="fab-total" id="fabTotal">0 ج.م</span>
+</button>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="سلة الطلب">
+  <div class="drawer-head">
+    <h2 id="drawerTitle">سلة الطلب</h2>
+    <button class="icon-btn" id="drawerClose" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <div class="drawer-scroll" id="cartView">
+    <div id="cartList"></div>
+    <div class="empty-state" id="cartEmpty" hidden>
+      <b>السلة فاضية</b>
+      اختار اللي يعجبك من المنيو وابدأ الطلب.
+    </div>
+  </div>
+
+  <div class="drawer-scroll" id="checkoutView" hidden>
+    <form id="checkoutForm" novalidate>
+      <div class="field">
+        <label for="cName">الاسم <span class="hint">(اختياري)</span></label>
+        <input class="input" id="cName" type="text" placeholder="اسمك" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="cPhone">رقم موبايلك <span class="hint">(اختياري)</span></label>
+        <input class="input" id="cPhone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label>طريقة الطلب</label>
+        <div class="segmented" id="orderTypeSeg"></div>
+      </div>
+      <div class="field" id="addressField">
+        <label for="cAddress">العنوان</label>
+        <textarea class="textarea" id="cAddress" placeholder="الشارع، رقم العمارة، الدور، علامة مميزة…"></textarea>
+        <p class="field-hint">مش قادر تكتب العنوان؟ ابعت اللوكيشن على نفس شات واتساب بعد ما تبعت الطلب.</p>
+        <p class="err" id="addressErr">اكتب العنوان عشان الطلب يوصل.</p>
+      </div>
+      <div class="field" id="tableField" hidden>
+        <label for="cTable">رقم الطاولة</label>
+        <input class="input" id="cTable" type="text" inputmode="numeric" maxlength="2" placeholder="مثلاً 5">
+        <p class="err" id="tableErr">اكتب رقم الطاولة (من 1 لـ 99).</p>
+      </div>
+      <div class="field">
+        <label for="cNotes">ملاحظات <span class="hint">(اختياري)</span></label>
+        <textarea class="textarea" id="cNotes" placeholder="أي طلب خاص…"></textarea>
+      </div>
+    </form>
+  </div>
+
+  <div class="drawer-scroll" id="sentView" hidden>
+    <div class="sent-box">
+      <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12.5 5 5L20 6.5"/></svg></div>
+      <h3>طلبك اتجهز</h3>
+      <p>لو واتساب مفتحش لوحده، اضغط الزر اللي تحت عشان تبعته.</p>
+      <a class="btn btn-wa btn-block" id="waFallback" href="#" target="_blank" rel="noopener">افتح واتساب وابعت الطلب</a>
+      <button class="btn btn-outline btn-block" id="newOrder" type="button" style="margin-top:8px">ابدأ طلب جديد</button>
+    </div>
+  </div>
+
+  <div class="drawer-foot" id="drawerFoot">
+    <div class="totals" id="totals"></div>
+    <button class="btn btn-primary btn-block" id="toCheckout" type="button">متابعة الطلب</button>
+    <button class="btn btn-wa btn-block" id="sendWa" type="button" hidden>إرسال الطلب على واتساب</button>
+  </div>
+</aside>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-media">
+    <img id="sheetImg" alt="">
+    <button class="icon-btn sheet-close" id="sheetClose" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="sheet-scroll">
+    <h3 id="sheetName"></h3>
+    <p class="sheet-desc" id="sheetDesc"></p>
+    <div id="sheetOptions"></div>
+  </div>
+  <div class="sheet-foot">
+    <div class="qty">
+      <button type="button" id="sheetMinus" aria-label="أقل">−</button>
+      <b id="sheetQty">1</b>
+      <button type="button" id="sheetPlus" aria-label="أكتر">+</button>
+    </div>
+    <button class="btn btn-primary" id="sheetAdd" type="button">أضف للسلة · <span id="sheetPrice">0</span></button>
+  </div>
+</div>
+
+<div class="install-sheet" id="installSheet" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="installSheetTitle">
+  <div class="install-card" tabindex="-1">
+    <div class="install-head">
+      <b id="installSheetTitle">أضف المنيو على شاشتك</b>
+      <button class="icon-btn" id="installSheetClose" type="button" aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <p class="install-sub">كده المنيو يبقى أيقونة على موبايلك، وتفتحه بضغطة من غير ما تمسح الكود كل مرة.</p>
+    <ol class="install-steps">
+      <li>
+        <span class="install-num">١</span>
+        <span>دوس على زرار المشاركة
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 12v7a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-7"/></svg>
+          في سفاري (المربع اللي فيه سهم طالع).</span>
+      </li>
+      <li>
+        <span class="install-num">٢</span>
+        <span>اختار <b>«إضافة إلى الشاشة الرئيسية»</b> من القايمة اللي هتفتح.</span>
+      </li>
+      <li>
+        <span class="install-num">٣</span>
+        <span>دوس <b>«إضافة»</b> فوق — الأيقونة هتظهر على شاشتك.</span>
+      </li>
+    </ol>
+    <p class="install-note" id="installNote" hidden></p>
+    <button class="btn btn-primary btn-block" id="installSheetOk" type="button">تمام</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"><span></span></div>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/install.js"></script>
+</body>
+</html>

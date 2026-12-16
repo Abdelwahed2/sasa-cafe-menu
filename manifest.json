@@ -1,0 +1,19 @@
+{
+  "name": "الصاصا كافيه — المنيو",
+  "short_name": "الصاصا كافيه",
+  "description": "منيو الصاصا كافيه — قهوة وحلويات وعصائر. اختار طلبك وابعته على واتساب في ثواني.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF9F1",
+  "theme_color": "#4A1E08",
+  "categories": ["food", "shopping"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
