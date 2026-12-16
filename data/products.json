@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T01:56:00.000Z",
+  "updatedAt": "2026-12-16T21:19:02.847Z",
   "store": {
     "name": "الصاصا كافيه",
-    "kicker": "منيو إلكتروني · تانيس",
     "tagline": "قهوة على مزاجك وحلويات تكمّل اليوم — اختار طلبك وابعته لنا على واتساب.",
+    "kicker": "منيو إلكتروني · تانيس",
     "logo": "assets/logo.png",
     "cover": "",
     "whatsapp": "201098658847",
@@ -51,6 +51,10 @@
       "image": "assets/products/tea.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -80,11 +84,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_02",
@@ -95,6 +95,10 @@
       "image": "assets/products/turkish-coffee.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -124,11 +128,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_03",
@@ -139,6 +139,10 @@
       "image": "assets/products/french-coffee.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -168,11 +172,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_04",
@@ -183,6 +183,10 @@
       "image": "assets/products/anise-tea.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -212,11 +216,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_05",
@@ -227,6 +227,10 @@
       "image": "assets/products/fenugreek.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -256,11 +260,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_06",
@@ -271,6 +271,10 @@
       "image": "assets/products/cinnamon-tea.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -300,11 +304,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_07",
@@ -315,6 +315,10 @@
       "image": "assets/products/hibiscus.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -344,11 +348,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_08",
@@ -359,6 +359,10 @@
       "image": "assets/products/mint-tea.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -388,11 +392,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_09",
@@ -403,6 +403,10 @@
       "image": "assets/products/sahlab.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -432,11 +436,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_10",
@@ -447,6 +447,10 @@
       "image": "assets/products/hot-lemon.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -476,11 +480,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_11",
@@ -491,6 +491,10 @@
       "image": "assets/products/rice-pudding.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_flavour",
@@ -548,11 +552,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_12",
@@ -563,6 +563,10 @@
       "image": "assets/products/custard.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_extras",
@@ -592,11 +596,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_13",
@@ -607,6 +607,10 @@
       "image": "assets/products/jelly.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_extras",
@@ -636,11 +640,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_14",
@@ -651,6 +651,10 @@
       "image": "assets/products/twist.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_flavour",
@@ -708,11 +712,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_15",
@@ -723,6 +723,10 @@
       "image": "assets/products/waffle.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_extras",
@@ -752,11 +756,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_16",
@@ -767,6 +767,10 @@
       "image": "assets/products/cheesecake.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_extras",
@@ -796,11 +800,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_17",
@@ -811,6 +811,10 @@
       "image": "assets/products/molten-cake.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_extras",
@@ -840,11 +844,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_18",
@@ -855,6 +855,10 @@
       "image": "assets/products/mango-juice.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -907,11 +911,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_19",
@@ -922,6 +922,10 @@
       "image": "assets/products/banana-juice.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -951,11 +955,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_20",
@@ -966,6 +966,10 @@
       "image": "assets/products/strawberry-milk.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -1018,11 +1022,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_21",
@@ -1033,6 +1033,10 @@
       "image": "assets/products/banana-straw.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -1085,11 +1089,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_22",
@@ -1100,6 +1100,10 @@
       "image": "assets/products/guava-juice.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -1129,11 +1133,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_23",
@@ -1144,6 +1144,10 @@
       "image": "assets/products/lemon-mint.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -1196,11 +1200,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_24",
@@ -1211,6 +1211,10 @@
       "image": "assets/products/iced-coffee.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات على الطلب"
+      },
       "options": [
         {
           "id": "o_sugar",
@@ -1286,11 +1290,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات على الطلب"
-      }
+      ]
     },
     {
       "id": "p_25",
@@ -1301,11 +1301,11 @@
       "image": "assets/products/water.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_26",
@@ -1316,11 +1316,11 @@
       "image": "assets/products/cola.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_27",
@@ -1331,11 +1331,11 @@
       "image": "assets/products/lemon-lime.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_28",
@@ -1346,11 +1346,11 @@
       "image": "assets/products/orange-soda.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_29",
@@ -1361,11 +1361,11 @@
       "image": "assets/products/apple-soda.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_30",
@@ -1376,11 +1376,11 @@
       "image": "assets/products/energy-red.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_31",
@@ -1391,11 +1391,11 @@
       "image": "assets/products/energy-can.webp",
       "available": true,
       "featured": false,
-      "options": [],
       "note": {
         "on": true,
         "label": "ملاحظات على الطلب"
-      }
+      },
+      "options": []
     },
     {
       "id": "p_32",
@@ -1406,6 +1406,10 @@
       "image": "assets/products/indomie-small.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات (شطة، جبنة، مياه أقل...)"
+      },
       "options": [
         {
           "id": "o_lemon",
@@ -1443,11 +1447,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات (شطة، جبنة، مياه أقل...)"
-      }
+      ]
     },
     {
       "id": "p_33",
@@ -1458,6 +1458,10 @@
       "image": "assets/products/indomie-large.webp",
       "available": true,
       "featured": false,
+      "note": {
+        "on": true,
+        "label": "ملاحظات (شطة، جبنة، مياه أقل...)"
+      },
       "options": [
         {
           "id": "o_lemon",
@@ -1495,11 +1499,7 @@
             }
           ]
         }
-      ],
-      "note": {
-        "on": true,
-        "label": "ملاحظات (شطة، جبنة، مياه أقل...)"
-      }
+      ]
     }
   ],
   "presets": [
