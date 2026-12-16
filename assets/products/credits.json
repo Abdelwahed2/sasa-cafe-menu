@@ -1,0 +1,302 @@
+[
+  {
+    "product_id": "p_01",
+    "slug": "tea",
+    "title": "Azerbaijanian cup of tea",
+    "creator": "Shuhrataxmedov",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=19429917",
+    "product": "شاي"
+  },
+  {
+    "product_id": "p_02",
+    "slug": "turkish-coffee",
+    "title": "Turkish coffee starting to boil",
+    "creator": "Nate Steiner",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=22952986",
+    "file": "p_02_1.jpg",
+    "product": "قهوة تركي"
+  },
+  {
+    "product_id": "p_03",
+    "slug": "french-coffee",
+    "title": "French Press coffee making 17",
+    "creator": "Infrogmation",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=133792874",
+    "product": "قهوة فرنساوي"
+  },
+  {
+    "product_id": "p_04",
+    "slug": "anise-tea",
+    "title": "Free herbal tea cup close",
+    "creator": "rawpixel",
+    "license": "CC0 1.0",
+    "page": "https://www.rawpixel.com/image/5926082/photo-image-public-domain-free-tea",
+    "product": "يانسون"
+  },
+  {
+    "product_id": "p_05",
+    "slug": "fenugreek",
+    "title": "Glass mug of herbal tea on table",
+    "creator": "Pixabay",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/morning-tea-tea-bag-herbs-glass-750902/",
+    "product": "حلبة"
+  },
+  {
+    "product_id": "p_06",
+    "slug": "cinnamon-tea",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "قرفة"
+  },
+  {
+    "product_id": "p_07",
+    "slug": "hibiscus",
+    "title": "Red hibiscus tea in a white cup",
+    "creator": "Pixabay contributor",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/cup-of-tea-hibiscus-tea-karkade-5074351/",
+    "product": "كركديه"
+  },
+  {
+    "product_id": "p_08",
+    "slug": "mint-tea",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "نعناع"
+  },
+  {
+    "product_id": "p_09",
+    "slug": "sahlab",
+    "title": "Sahlab with crushed pistachio and cinnamon",
+    "creator": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sahlab_with_crushed_pistachio_and_cinnamon.jpg",
+    "product": "سحلب"
+  },
+  {
+    "product_id": "p_10",
+    "slug": "hot-lemon",
+    "title": "Hot lemon tea in glass mug",
+    "creator": "Pixabay",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/lemon-tea-tea-cup-of-tea-lemon-937245/",
+    "file": "cand_lemon_a.jpg",
+    "product": "ليمون سخن"
+  },
+  {
+    "product_id": "p_11",
+    "slug": "rice-pudding",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "رز بلبن"
+  },
+  {
+    "product_id": "p_12",
+    "slug": "custard",
+    "title": "Caramel flan in white dish",
+    "creator": "Pixabay",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/pudding-vanilla-pudding-dessert-1107/",
+    "product": "كاسترد"
+  },
+  {
+    "product_id": "p_13",
+    "slug": "jelly",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "جيلي"
+  },
+  {
+    "product_id": "p_14",
+    "slug": "twist",
+    "title": "صورة من تصوير صاحب الكافيه — علبة تويست الأصلية (Original)",
+    "creator": "صاحب الكافيه (صورة مقدَّمة من المستخدم)",
+    "license": "صورة مقدَّمة من المستخدم لمنتجه — لا قيود ترخيص",
+    "page": "",
+    "product": "تويست",
+    "note": "User-supplied photo of the café's own Twist Original can; cropped and straightened."
+  },
+  {
+    "product_id": "p_15",
+    "slug": "waffle",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "وافل"
+  },
+  {
+    "product_id": "p_16",
+    "slug": "cheesecake",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "تشيز كيك"
+  },
+  {
+    "product_id": "p_17",
+    "slug": "molten-cake",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "مولتن كيك"
+  },
+  {
+    "product_id": "p_18",
+    "slug": "mango-juice",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "عصير مانجا"
+  },
+  {
+    "product_id": "p_19",
+    "slug": "banana-juice",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "عصير موز"
+  },
+  {
+    "product_id": "p_20",
+    "slug": "strawberry-milk",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "حليب فراولة"
+  },
+  {
+    "product_id": "p_21",
+    "slug": "banana-straw",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "موز فراولة"
+  },
+  {
+    "product_id": "p_22",
+    "slug": "guava-juice",
+    "title": "Pink guava smoothie with fresh fruit",
+    "creator": "Pixabay contributor",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/guava-fresh-juicy-diet-fruit-2420422/",
+    "product": "عصير جوافة"
+  },
+  {
+    "product_id": "p_23",
+    "slug": "lemon-mint",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "ليمون نعناع"
+  },
+  {
+    "product_id": "p_24",
+    "slug": "iced-coffee",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "آيس كوفي"
+  },
+  {
+    "product_id": "p_25",
+    "slug": "water",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "مياه معدنية"
+  },
+  {
+    "product_id": "p_26",
+    "slug": "cola",
+    "title": "Cola with ice and lemon in glass (unbranded)",
+    "creator": "Pixabay",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/cola-drink-lemonade-coke-1960326/",
+    "product": "كولا"
+  },
+  {
+    "product_id": "p_27",
+    "slug": "lemon-lime",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "سبرايت"
+  },
+  {
+    "product_id": "p_28",
+    "slug": "orange-soda",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "فانتا"
+  },
+  {
+    "product_id": "p_29",
+    "slug": "apple-soda",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "فيوري"
+  },
+  {
+    "product_id": "p_30",
+    "slug": "energy-red",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "ستينج"
+  },
+  {
+    "product_id": "p_31",
+    "slug": "energy-can",
+    "title": "Drink cans",
+    "creator": "Pixabay contributor",
+    "license": "Pixabay Content License",
+    "page": "https://pixabay.com/photos/drink-soda-glasses-can-beverage-462776/",
+    "product": "فولت"
+  },
+  {
+    "product_id": "p_32",
+    "slug": "indomie-small",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "إندومي صغير"
+  },
+  {
+    "product_id": "p_33",
+    "slug": "indomie-large",
+    "title": "(unattributed)",
+    "creator": "",
+    "license": "—",
+    "page": "",
+    "product": "إندومي كبير"
+  }
+]

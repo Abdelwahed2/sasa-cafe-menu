@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A4B1F"/><stop offset=".45" stop-color="#5C2A0E"/><stop offset="1" stop-color="#2E1205"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".22" cy=".28" r=".78">
+      <stop offset="0" stop-color="#F7C878" stop-opacity=".34"/><stop offset="1" stop-color="#F7C878" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#FBE7C2" fill-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#glow)"/>
+  <rect width="1200" height="640" fill="url(#dots)"/>
+  <g fill="none" stroke="#FBE7C2" stroke-opacity=".16" stroke-width="2">
+    <circle cx="235" cy="330" r="150"/><circle cx="235" cy="330" r="215"/><circle cx="235" cy="330" r="285"/>
+  </g>
+  <g fill="none" stroke="#E8912B" stroke-opacity=".22" stroke-width="2.5" stroke-linecap="round">
+    <path d="M120 520c40-26 80-26 120 0s80 26 120 0"/>
+  </g>
+  <g fill="#FBE7C2" fill-opacity=".05">
+    <rect x="820" y="300" width="420" height="420" rx="80" transform="rotate(-16 1030 510)"/>
+  </g>
+</svg>
